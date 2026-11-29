@@ -209,10 +209,10 @@ div[data-testid="stAlert"] {
 
 with st.sidebar:
 
-    st.markdown("""
+    st.html("""
     <div style="padding: 15px 0 25px 0;">
 
-        <div style="font-size: 34px;">🚗</div>
+        <div style="font-size: 34px;"></div>
 
         <div style="
             font-size: 23px;
@@ -231,7 +231,7 @@ with st.sidebar:
         </div>
 
     </div>
-    """, unsafe_allow_html=True)
+    """)
 
     st.divider()
 
@@ -250,7 +250,7 @@ with st.sidebar:
 
     st.markdown("### System Information")
 
-    st.markdown("""
+    st.html("""
     <div style="
         background: #172A3C;
         padding: 14px;
@@ -269,7 +269,7 @@ with st.sidebar:
         </div>
 
     </div>
-    """, unsafe_allow_html=True)
+    """,)
 
     st.markdown("""
     <div style="
